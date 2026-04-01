@@ -99,7 +99,7 @@ Manually installing AWSGoat would require you to follow these steps:
 
 **Step 1.** Clone the repo
 ```sh
-git clone https://github.com/ine-labs/AWSGoat
+git clone https://github.com/ahouab/AWSGoat
 ```
 
 **Step 2.** Configure AWS User Account Credentials
